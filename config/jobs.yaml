@@ -1,0 +1,24 @@
+# Job Applications List
+# Add job URLs here and I'll analyze them and prepare applications
+
+jobs:
+  - url: "https://jobs.rbinternational.com/job/Wien-Student-Job-%28fmx%29-Test-Automation-Engineering-in-IT-Delivery-Retail-CRM-Platform-%2820-25-hweek%29-1190/1353657557/"
+    company: "Raiffeisen Bank International"
+    position: "Student Job - Test Automation Engineering (IT Delivery Retail CRM Platform)"
+    location: "Vienna, Austria"
+    hours: "20-25 h/week"
+    salary: "EUR 2,538.57/month (based on 38.5h)"
+    status: "ready_to_apply"
+    priority: "high"
+    deadline: ""
+    cover_letter: "applications/RBI_TestAutomation_CoverLetter.txt"
+    notes: "English required, German is a plus. CI/CD, cloud, agile environment."
+    key_skills_matched:
+      - "Python, Shell scripting"
+      - "Git, Jira"
+      - "Test automation"
+      - "CI/CD pipelines"
+      - "Agile team experience"
+      - "AI tools for efficiency"
+
+# Add more jobs below:

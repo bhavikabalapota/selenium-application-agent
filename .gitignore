@@ -1,0 +1,24 @@
+# ─── Secrets & credentials ───
+.env
+credentials.yaml
+
+# ─── Personal documents (resumes, certs, cover letters) ───
+*.pdf
+applications/*/cover_letter.txt
+
+# ─── Python ───
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ─── ChromeDriver (local binary) ───
+chromedriver-mac-arm64/
+chromedriver.zip
+
+# ─── macOS ───
+.DS_Store
+
+# ─── Runtime artifacts ───
+screenshots/
+logs/

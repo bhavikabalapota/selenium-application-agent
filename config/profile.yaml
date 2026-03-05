@@ -1,0 +1,93 @@
+# Your Application Profile
+# Fill in your details below
+
+personal:
+  full_name: ""        # e.g. "Jane Doe"
+  email: ""            # e.g. "jane@example.com"
+  phone: ""            # e.g. "+49 170 1234567"
+  address: ""          # e.g. "Stuttgart, Germany"
+  city: ""
+  postal_code: ""
+  country: "Germany"
+  nationality: ""      # e.g. "Indian"
+  work_permit: ""      # e.g. "Student Visa"
+
+education:
+  university: ""           # e.g. "University of Stuttgart"
+  degree: ""               # e.g. "Master of Science"
+  field: ""                # e.g. "Computer Science"
+  start_date: ""
+  expected_graduation: ""
+  current_semester: ""
+  previous_degree: ""
+  previous_university: ""
+  previous_gpa: ""
+
+skills:
+  programming_languages:
+    - "C"
+    - "C++"
+    - "Python"
+    - "SQL"
+    - "Shell Scripting"
+  frameworks:
+    - "PyTorch"
+    - "TensorFlow"
+    - "NumPy"
+    - "Pandas"
+    - "MATLAB"
+  tools:
+    - "Linux"
+    - "Git"
+    - "Gerrit"
+    - "Asyncio"
+    - "Threading"
+    - "Multiprocessing"
+    - "psutil"
+    - "tracemalloc"
+    - "torch.profiler"
+  ai_systems:
+    - "Transformer Internals"
+    - "LLM Inference Pipeline"
+    - "KV-Cache Management"
+    - "FP32/FP16 Precision"
+    - "Mixed-Precision Inference"
+    - "Concurrency Models"
+    - "Memory Profiling"
+    - "Runtime Performance Analysis"
+  networking_protocols:
+    - "BGP"
+    - "EVPN"
+    - "OSPF"
+    - "TCP/IP"
+    - "BFD"
+    - "VxLAN"
+    - "GRE"
+    - "IVRL"
+  certifications:
+    - "LFCA (Linux Foundation Certified Associate)"
+  languages:
+    - language: "English"
+      level: "Fluent"
+    - language: "German"
+      level: "A2"  # Update with your German level (A1, A2, B1, etc.)
+
+experience:
+  - company: ""             # e.g. "ACME Corp"
+    title: ""
+    duration: ""
+    years: ""
+    highlights: []
+
+projects:
+  - name: ""               # e.g. "My Cool Project"
+    date: ""
+    stack: ""
+    highlights: []
+
+work_preferences:
+  hours_per_week: 20
+  earliest_start: ""
+  salary_expectation: "Negotiable"
+  preferred_locations:
+    - "Stuttgart"
